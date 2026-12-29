@@ -3,7 +3,6 @@ description: "Zero dependencies, CLI+TUI builder, versatile logging/tracing, sim
 version: 3.2.3
 homepage: https://pub.dev/packages/cmdline
 repository: https://github.com/sebastiantomlinsonnel/cmdline
-issue_tracker: https://github.com/sebastiantomlinsonnel/cmdline/issues
 documentation: https://sebastiantomlinsonnel.github.io/cmdline/docs/index.html
 topics:
   - logging

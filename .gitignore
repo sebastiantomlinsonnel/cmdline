@@ -7,7 +7,6 @@
 pubspec.lock
 log
 *.log
-docs/api
-.old
+docs/src
 dartdoc_options.yaml
 dartdoc_schema.json

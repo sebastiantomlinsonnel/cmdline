@@ -1,5 +1,5 @@
 $version: 1
-output: docs/api/
+output: docs/src/
 include: [ ]
 exclude: [ ]
 includePrivate: true

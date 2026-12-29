@@ -1,7 +1,7 @@
 # cmdline
 
-**Build command-line apps people enjoy using, with one Dart package and zero dependencies.**
-
+> Zero dependencies, CLI+TUI builder, versatile logging/tracing, simple ANSI styling, comprehensive extensions
+---
 [![pub package](https://img.shields.io/pub/v/cmdline.svg)](https://pub.dev/packages/cmdline)
 [![pub points](https://img.shields.io/pub/points/cmdline)](https://pub.dev/packages/cmdline/score)
 [![likes](https://img.shields.io/pub/likes/cmdline)](https://pub.dev/packages/cmdline/score)
@@ -255,6 +255,10 @@ await run
 ('''
   git fetch
   git status --short
+
+
+
+
 
 
 
