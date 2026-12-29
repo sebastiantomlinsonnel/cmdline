@@ -1,0 +1,23 @@
+$version: 1
+output: docs/api/
+include: [ ]
+exclude: [ ]
+includePrivate: true
+srcLibraries: true
+format: html
+title: ""
+inferDocs: true
+markInferred: true
+useReadme: true
+includeChangelog: true
+includeExamples: true
+groupWidgets: true
+hideObjectMembers: true
+runnable: true
+sourceUrl: ""
+theme: auto
+diagrams: true
+llmsTxt: false
+singleFile: "../index.html"
+compareTo: ""
+barrels: [ ]

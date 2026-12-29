@@ -1,0 +1,23 @@
+name: cmdline
+description: "Zero dependencies, CLI+TUI builder, versatile logging/tracing, simple ANSI styling, comprehensive extensions"
+version: 3.2.3
+homepage: https://pub.dev/packages/cmdline
+repository: https://github.com/sebastiantomlinsonnel/cmdline
+issue_tracker: https://github.com/sebastiantomlinsonnel/cmdline/issues
+documentation: https://sebastiantomlinsonnel.github.io/cmdline/docs/index.html
+topics:
+  - logging
+  - console
+  - cli
+  - terminal
+  - tui
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.33.0
+  dart_code_linter: ^4.4.5
