@@ -1,6 +1,6 @@
 ### 3.2.3
 
-- Cleaning up
+- Bug fixes
 
 ### 3.2.2
 

@@ -1,16 +1,37 @@
-# cmdline
+<h1 align="center">cmdline</h1>
 
-> Zero dependencies, CLI+TUI builder, versatile logging/tracing, simple ANSI styling, comprehensive extensions
----
-[![pub package](https://img.shields.io/pub/v/cmdline.svg)](https://pub.dev/packages/cmdline)
-[![pub points](https://img.shields.io/pub/points/cmdline)](https://pub.dev/packages/cmdline/score)
-[![likes](https://img.shields.io/pub/likes/cmdline)](https://pub.dev/packages/cmdline/score)
-[![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://pub.dev/packages/cmdline/dependencies)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/sebastiantomlinsonnel/cmdline/blob/master/LICENSE)
+<p align="center">
+  <strong>Build command-line apps people enjoy using, with one Dart package and zero dependencies.</strong>
+</p>
 
-![A project wizard built with cmdline: prompts with validation, a live task list and a summary box](https://raw.githubusercontent.com/sebastiantomlinsonnel/cmdline/master/docs/demo-create-app.gif)
+<p align="center">
+  <a href="https://sebastiantomlinsonnel.github.io/cmdline/docs/"><img src="https://img.shields.io/badge/Read_the_docs-%E2%86%92-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Read the docs" height="40"></a>
+</p>
 
-*That whole wizard is [about 80 lines](example/create_app.dart).*
+<p align="center">
+  <a href="https://pub.dev/packages/cmdline"><img src="https://img.shields.io/pub/v/cmdline.svg" alt="pub package"></a>
+  <a href="https://pub.dev/packages/cmdline/score"><img src="https://img.shields.io/pub/points/cmdline" alt="pub points"></a>
+  <a href="https://pub.dev/packages/cmdline/score"><img src="https://img.shields.io/pub/likes/cmdline" alt="likes"></a>
+  <a href="https://pub.dev/packages/cmdline"><img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="dependencies: 0"></a>
+  <a href="https://github.com/sebastiantomlinsonnel/cmdline/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license: MIT"></a>
+</p>
+
+<p align="center">
+  <a href="#build-a-cli-in-minutes">CLI builder</a> •
+  <a href="#prompts-that-feel-native">Prompts</a> •
+  <a href="#spinners-progress-bars-and-task-lists">Progress</a> •
+  <a href="#logging">Logging</a> •
+  <a href="#tables-boxes-and-trees">Tables</a> •
+  <a href="#colours-and-styles">Styling</a> •
+  <a href="#files-and-shell-commands">Shell</a> •
+  <a href="#testing">Testing</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sebastiantomlinsonnel/cmdline/master/docs/demo-create-app.gif" alt="A project wizard built with cmdline: prompts with validation, a live task list and a summary box">
+  <br>
+  <em>That whole wizard is <a href="https://github.com/sebastiantomlinsonnel/cmdline/blob/master/example/create_app.dart">about 80 lines</a>.</em>
+</p>
 
 Commands and flags, interactive prompts, spinners, progress bars, task lists, tables, colours, logging, files and shell commands, all designed to work together. One import, and it
 behaves the same in PowerShell, cmd and sh.
@@ -95,7 +116,7 @@ and short options are capitals, so the two never get mixed up.
 
 The full version of this app is [`example/todo.dart`](example/todo.dart).
 
-### Docs for free
+### Docs
 
 Run your app with `--docs` and it writes a reference with an explanation and examples for every command, argument, flag and option. Pick the format when you create the CLI:
 
@@ -193,9 +214,7 @@ verbose('Only shown with --verbose');
 LogFile
 (
 '
-build
-.
-log
+build.log
 '
 ); // every line is saved here too
 ```
@@ -227,6 +246,9 @@ AnsiTheme.say(Widgets.callout('Deployed to production.', tone: Tone.success));
 Style any string with getters, from 16 colours up to true colour, plus clickable links. One theme sets the colours, symbols and box style for every prompt and widget.
 
 ```dart
+import 'package:cmdline/ansi_constants.dart'; // for BoxChars
+import 'package:cmdline/cmdline.dart';
+
 print
 ('Done
 '
@@ -256,13 +278,6 @@ await run
   git fetch
   git status --short
 
-
-
-
-
-
-
-
 '''
 );
 
@@ -281,9 +296,7 @@ FS.setExtension('lib/a.dart', '.js'); // lib/a.js
 await Net.fetch('https://example.com/data.json'
 ,
 '
-data
-.
-json
+data.json
 '
 );
 ```
@@ -311,16 +324,17 @@ void main() {
 
 ## Import only what you need
 
-| Import                             | What you get                                                       |
-|------------------------------------|--------------------------------------------------------------------|
-| `package:cmdline/cmdline.dart`     | Everything below, except testing                                   |
-| `package:cmdline/cli.dart`         | The CLI builder, prompts, pickers, widgets, spinners and tasks     |
-| `package:cmdline/logging.dart`     | Log levels, log files and progress bars                            |
-| `package:cmdline/ansi.dart`        | Styles, colours, themes and terminal escape codes                  |
-| `package:cmdline/cmd.dart`         | Files, paths, shell commands, processes and downloads              |
-| `package:cmdline/core.dart`        | Extensions and helpers for strings, numbers, lists, dates and more |
-| `package:cmdline/cmdline_web.dart` | The parts that also run on the web                                 |
-| `package:cmdline/testing.dart`     | `MockTerminal` for testing prompts                                 |
+| Import                                | What you get                                                       |
+|---------------------------------------|--------------------------------------------------------------------|
+| `package:cmdline/cmdline.dart`        | Everything below, except `ansi_constants.dart` and `testing.dart`  |
+| `package:cmdline/cli.dart`            | The CLI builder, prompts, pickers, widgets, spinners and tasks     |
+| `package:cmdline/logging.dart`        | Log levels, log files and progress bars                            |
+| `package:cmdline/ansi.dart`           | Styles, colours, themes and terminal escape codes                  |
+| `package:cmdline/ansi_constants.dart` | Box styles (`BoxChars`) and raw ANSI constants                     |
+| `package:cmdline/cmd.dart`            | Files, paths, shell commands, processes and downloads              |
+| `package:cmdline/core.dart`           | Extensions and helpers for strings, numbers, lists, dates and more |
+| `package:cmdline/cmdline_web.dart`    | The parts that also run on the web                                 |
+| `package:cmdline/testing.dart`        | `MockTerminal` for testing prompts                                 |
 
 ## Try it
 
@@ -333,4 +347,7 @@ dart run example/todo.dart --docs      # writes todo.html
 dart run example/main.dart --all       # a tour of every feature
 ```
 
-Every class and function is documented with examples in the [API reference](https://pub.dev/documentation/cmdline/latest/).
+## Documentation
+
+Every class and function is documented with examples. Browse the **[full documentation](https://sebastiantomlinsonnel.github.io/cmdline/docs/)**, or
+the [API reference on pub.dev](https://pub.dev/documentation/cmdline/latest/).
